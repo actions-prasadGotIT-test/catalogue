@@ -4,7 +4,7 @@ jobs:
   feature-workflow:
     uses: actions-prasadGotIT-test/workflow/.github/workflows/feature-nodejs-workflow.yaml@main
     with:
-      project: roboshop
+      project: roboshop1
       component: catalogue
       environment: dev
     
