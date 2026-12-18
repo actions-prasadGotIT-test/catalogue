@@ -6,8 +6,7 @@ permissions:
   security-events: read
 jobs: 
   feature-workflow:
-    if: github.ref != 'refs/heads/main'
-    uses: prasadGotIT/actions-prasadGotIT-test/workflows/.github/workflows/feature-nodejs-workflow.yaml@main
+    uses: actions-prasadGotIT-test/workflows/.github/workflows/feature-nodejs-workflow.yaml@main
     with:
       project: roboshop
       component: catalogue
