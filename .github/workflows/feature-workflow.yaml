@@ -1,0 +1,17 @@
+name: feature-workflow # workflow name
+on: [push]
+permissions:
+  contents: read
+  statuses: write
+  security-events: read
+jobs: 
+  feature-workflow:
+    if: github.ref != 'refs/heads/main'
+    uses: actions-prasadGotIT-test/workflows/.github/workflows/feature-nodejs-workflow.yaml@main
+    with:
+      project: roboshop
+      component: catalogue
+      environment: dev
+    secrets: inherit
+
+  
